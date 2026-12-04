@@ -275,7 +275,7 @@ About description (max 160 characters)
 - RXLauncher - High-performance Minecraft Java Launcher for Android with Fabric, Forge, NeoForge and full mod support.
 
 Website URL (recommend to set if you have one)
-- Suggested: https://rxlauncherr.netlify.app (GitHub Pages) or your official product site.
+- Suggested: https://ryzenx.bond (GitHub Pages) or your official product site.
   - If you have a hosted website, set it here (helps SEO).
 
 Social preview image
