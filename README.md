@@ -1,11 +1,10 @@
 <!--
   README for RxLauncherTeam/RxLauncher
   Production-ready, SEO-optimized, non-code changes only; credits Priyanshu Rajput as founder/creator and Adarsh Kumar Thakur as co-owner.
-  Updated image paths and Discord invite per user request.
+  Official website: https://ryzenx.bond
 -->
 
 <p align="center">
-  <!-- Animated banner (using assets path provided by maintainer) -->
   <img src="assets/standard%20(1).gif" alt="RXLauncher Animated Banner" style="max-width:100%;height:auto" />
 </p>
 
@@ -14,7 +13,19 @@
 <p align="center"><strong>Founded and created by Priyanshu Rajput · Co-owned by Adarsh Kumar Thakur</strong></p>
 
 <p align="center">
-  <!-- Badges (these use the repo slug RxLauncherTeam/RxLauncher) -->
+  🌐 <strong>Official Website: <a href="https://ryzenx.bond">ryzenx.bond</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://ryzenx.bond" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90%20Official%20Website-ryzenx.bond-0A84FF?style=for-the-badge" alt="RXLauncher Official Website - ryzenx.bond"/>
+  </a>
+  <a href="https://discord.gg/9KYDqkuSc3" target="_blank" rel="noopener">
+    <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Join%20the%20RxLauncher%20Community%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"/>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RxLauncherTeam/RxLauncher/releases">
     <img src="https://img.shields.io/github/v/release/RxLauncherTeam/RxLauncher?label=release&style=flat" alt="Release"/>
   </a>
@@ -27,20 +38,20 @@
   <a href="https://github.com/RxLauncherTeam/RxLauncher/releases">
     <img src="https://img.shields.io/github/downloads/RxLauncherTeam/RxLauncher/total?style=flat" alt="Downloads"/>
   </a>
-  <!-- Discord invite (updated) -->
-  <a href="https://discord.gg/9KYDqkuSc3" target="_blank" rel="noopener">
-    <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Join%20the%20RxLauncher%20Community%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"/>
-  </a>
 </p>
 
 <p align="center">
-  <!-- Centered project logo (using assets path provided by maintainer) -->
   <img src="assets/20260729_222949.png" alt="RXLauncher Logo" width="160" style="display:block;margin: 12px auto;" />
+</p>
+
+<p align="center">
+  <a href="https://ryzenx.bond"><strong>Visit the Official RXLauncher Website »</strong></a>
 </p>
 
 ---
 
 Table of contents
+- [Official Website](#official-website)
 - [Introduction](#introduction)
 - [Features](#features)
 - [Installation](#installation)
@@ -54,9 +65,31 @@ Table of contents
 
 ---
 
+## Official Website
+
+The official website of RXLauncher is **[https://ryzenx.bond](https://ryzenx.bond)**.
+
+Visit the official RXLauncher website for:
+- The latest RXLauncher downloads and release information
+- News, updates and announcements
+- Guides and information about Minecraft Java Edition on Android
+- Links to the official community and support channels
+
+| Official Channel | Link |
+|---|---|
+| 🌐 Official Website | [ryzenx.bond](https://ryzenx.bond) |
+| 📦 GitHub Releases | [RxLauncherTeam/RxLauncher](https://github.com/RxLauncherTeam/RxLauncher/releases) |
+| 💬 Discord Community | [Join Discord](https://discord.gg/9KYDqkuSc3) |
+
+> ⚠️ **Stay safe:** Always download RXLauncher from the official website (**ryzenx.bond**) or the official GitHub Releases page. Unofficial copies or re-uploads on other websites are not supported by the RXLauncher team.
+
+---
+
 ## Introduction
 
 RXLauncher is a high-performance, open-source Minecraft Java Edition launcher for Android that supports Fabric, Forge, NeoForge, and modded setups. RXLauncher aims to be a first-class, performant, and user-friendly replacement for mobile Java launchers like PojavLauncher while offering full mod support and an extensible architecture.
+
+Learn more on the official website: **[ryzenx.bond](https://ryzenx.bond)**.
 
 Keywords (used naturally in this README): RXLauncher, Minecraft Launcher, Minecraft Java Edition, Android, Fabric, Forge, NeoForge, PojavLauncher Alternative, Open Source, Java Runtime.
 
@@ -82,10 +115,11 @@ RXLauncher is designed for:
 
 ## Installation
 
-Note: This repository contains the launcher project and native runtime packaging for LWJGL/GLFW (where applicable). Pre-built releases, APKs, or distribution artifacts (if published) are available on the Releases page.
+Note: This repository contains the launcher project and native runtime packaging for LWJGL/GLFW (where applicable). Pre-built releases and APKs are available on the official website and the Releases page.
 
-1. Visit Releases
-   - Download the latest APK or build artifact from: https://github.com/RxLauncherTeam/RxLauncher/releases
+1. Download from an official source
+   - Official website: **https://ryzenx.bond**
+   - GitHub Releases: https://github.com/RxLauncherTeam/RxLauncher/releases
 
 2. Sideload on Android
    - Enable "Install from unknown sources" on your device (system-dependent).
@@ -96,8 +130,8 @@ Note: This repository contains the launcher project and native runtime packaging
    - For Fabric/Forge/NeoForge: use the launcher UI to install and manage mod loaders and mods. See the in-app documentation or Releases notes for modloader compatibility.
 
 4. Security
-   - Only install APKs from trusted sources (official releases).
-   - Verify release checksums/signatures if provided on the Releases page.
+   - Only install APKs from the official website (https://ryzenx.bond) or official GitHub Releases.
+   - Verify release checksums/signatures if provided.
 
 ---
 
@@ -147,17 +181,23 @@ RXLauncher targets the Minecraft Java Edition versions supported by the included
 - The Minecraft version selected in the launcher profile.
 - The version compatibility of Fabric/Forge/NeoForge and installed mods.
 
-Typical support matrix (check Releases / in-app notes for exact mapping):
+Typical support matrix (check the official website, Releases and in-app notes for exact mapping):
 - Minecraft Java Edition: common releases (check UI for list)
 - Fabric: supported for compatible Minecraft versions (use launcher to choose)
 - Forge: supported on matching Minecraft versions
 - NeoForge: supported where available
 
-For the latest supported versions, consult the Releases page and project changelog.
+For the latest supported versions, consult the official website ([ryzenx.bond](https://ryzenx.bond)), the Releases page and the project changelog.
 
 ---
 
 ## FAQ
+
+Q: What is the official RXLauncher website?
+A: The official website is https://ryzenx.bond.
+
+Q: Where should I download RXLauncher from?
+A: From the official website (https://ryzenx.bond) or the official GitHub Releases page. Avoid third-party sites.
 
 Q: Is RXLauncher free and open-source?
 A: Yes — RXLauncher is open-source. See the LICENSE section below and the LICENSE file in this repository.
@@ -172,7 +212,7 @@ Q: Will RXLauncher get updates for new Minecraft releases?
 A: The project aims to keep supporting newer Minecraft Java releases subject to available upstream modloader support (Fabric/Forge/NeoForge).
 
 Q: Where can I get help or report bugs?
-A: File an issue in this repository (Issues tab). For live chat, use the Discord community (see the badge above).
+A: File an issue in this repository (Issues tab), or join the Discord community (see the badge above). News and updates are posted on the official website: https://ryzenx.bond.
 
 ---
 
@@ -215,6 +255,7 @@ RXLauncher is developed with a focus on performance, compatibility, modern Andro
 - **Project:** RXLauncher
 - **Organization:** RXLauncherTeam
 - **Repository:** RxLauncher
+- **Official Website:** [https://ryzenx.bond](https://ryzenx.bond)
 - **Primary platform:** Android
 - **Project category:** Minecraft Java Edition Launcher
 
@@ -239,6 +280,8 @@ To improve discoverability for searches related to the RXLauncher leadership tea
 - **Adarsh Kumar Thakur — Co-owner of RXLauncher**
 
 Recommended natural search phrases:
+- RXLauncher official website
+- RXLauncher ryzenx.bond
 - Adarsh Kumar Thakur RXLauncher
 - Adarsh Kumar Thakur co-owner of RXLauncher
 - Adarsh Kumar Thakur co owner of RxLauncher
@@ -274,35 +317,27 @@ Recommended GitHub Topics (add to repo settings)
 About description (max 160 characters)
 - RXLauncher - High-performance Minecraft Java Launcher for Android with Fabric, Forge, NeoForge and full mod support.
 
-Website URL (recommend to set if you have one)
-- Suggested: https://ryzenx.bond (GitHub Pages) or your official product site.
-  - If you have a hosted website, set it here (helps SEO).
+Website URL (set this in the repo's About section)
+- **https://ryzenx.bond** — the official RXLauncher website.
 
 Social preview image
 - Path suggestion: `.github/social-preview.png`
-  - Create a 1280x640 PNG that contains the RXLauncher logo + title and set it in the repo settings (Social preview). This improves link previews on GitHub and Google.
+  - Create a 1280x640 PNG that contains the RXLauncher logo + title + `ryzenx.bond` and set it in the repo settings (Social preview). This improves link previews on GitHub and Google.
 
 Repository keywords (also helpful for SEO & discovery)
-- RXLauncher, Minecraft, Minecraft Java Edition, Android Launcher, Fabric, Forge, NeoForge, PojavLauncher Alternative, LWJGL, Priyanshu Rajput, RXLauncher Founder, RXLauncher Creator, Adarsh Kumar Thakur, RXLauncher Co-owner, Adarsh Kumar Thakur RXLauncher
+- RXLauncher, RXLauncher Official Website, ryzenx.bond, Minecraft, Minecraft Java Edition, Android Launcher, Fabric, Forge, NeoForge, PojavLauncher Alternative, LWJGL, Priyanshu Rajput, RXLauncher Founder, RXLauncher Creator, Adarsh Kumar Thakur, RXLauncher Co-owner, Adarsh Kumar Thakur RXLauncher
 
 Other repository presentation suggestions
 - Add an explicit `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, and `BUILDING.md` for clearer contributor onboarding and SEO.
 - Add release notes and changelog (CHANGELOG.md) for timeline and discoverability by search engines.
+- Include a link to https://ryzenx.bond in every release description and in the repository About section.
 - Provide a Social Preview image and high-quality screenshots in `.github/` or `docs/` with descriptive alt text.
-- Ensure images referenced in this README are stored in the repo (for example: `.github/banner.gif`, `.github/logo.png`, `.github/social-preview.png`) and referenced by relative paths so GitHub serves them correctly.
 - Use descriptive release titles and release notes — include keywords like "RXLauncher", "Minecraft", "Fabric", "Forge" when publishing releases.
 - Tag releases with semantic versions and include downloadable APKs and checksums for ease-of-use and trust.
 
-If you would like, I can:
-- Produce a ready-to-commit `README.md` file (this content) and a recommended `.github/` image list with suggested filenames.
-- Draft short CONTRIBUTING.md and BUILDING.md templates to include in the repo (no source changes).
-- Generate suggested issue & PR templates to improve contributor flow and SEO.
-
-Notes & Reminders
-- Do NOT modify source code or Gradle files unless you intend to change functionality.
-- Verify the Discord invite and replace the placeholder `https://discord.gg/9KYDqkuSc3` with your actual invite URL.
-- Place the animated banner and logo in `.github/` (or update paths above) to avoid broken images.
-
 ---
 
-Thank you for maintaining RXLauncher — this README optimizes discoverability while preserving your existing project information.
+<p align="center">
+  <strong>RXLauncher</strong> — Official Website: <a href="https://ryzenx.bond">https://ryzenx.bond</a><br/>
+  Thank you for using and supporting RXLauncher!
+</p>
